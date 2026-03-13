@@ -1,45 +1,86 @@
-# Assignment 1 - MyUniversityBuddy
+# Assignment 1: Implement Two Small Features in MyUniversityBuddy
 
-## Chosen Features
-1. Student Profile Card
-2. FAQ Section
+## Student Information
+**Name:** Ianzel Morales  
+**Student ID:** 2023-01096  
+**Program:** BSICT  
+**Year Level:** 3rd Year  
 
-## Mini Spec 1
+---
 
-**Feature name:** Student Profile Card  
-**Purpose:** To display the student's basic academic information in one clear section of the app.  
-**Expected user:** Students using MyUniversityBuddy  
-**Main functionality:** Shows the student's name, course, year level, section, and student ID in a profile card that can be accessed from the dashboard.
+## Project Overview
+MyUniversityBuddy is a simple student dashboard application that helps students access useful university information. The application runs locally and provides easy access to student information and frequently asked questions.
 
-**Acceptance Criteria:**
+The interface includes a dashboard layout with a welcome section and navigation buttons that allow users to open the Student Profile Card or the FAQ Section. This structure makes the application more organized and user-friendly.
+
+---
+
+## Features Implemented
+
+### Feature 1: Student Profile Card
+
+**Purpose**  
+The Student Profile Card displays basic academic information about the student in a clear and organized format.
+
+**Expected User**  
+Students using the MyUniversityBuddy application.
+
+**Main Functionality**  
+The feature displays student details such as name, program, year level, section, and student ID inside a profile card.
+
+**Acceptance Criteria**
 1. The profile card displays the student's name, course, year level, section, and student ID.
-2. The profile card is accessible from the dashboard through the Student Profile button.
-3. The profile card is readable and properly styled when the app runs locally.
+2. The profile card can be accessed from the dashboard using the Student Profile button.
+3. The information is clearly readable and properly displayed when the app runs locally.
 
-## Mini Spec 2
+---
 
-**Feature name:** FAQ Section  
-**Purpose:** To help students quickly find answers to common school-related questions.  
-**Expected user:** Students using MyUniversityBuddy  
-**Main functionality:** Displays a list of frequently asked questions and answers that can be opened from the dashboard.
+### Feature 2: FAQ Section
 
-**Acceptance Criteria:**
-1. The FAQ section displays at least 3 questions and answers.
-2. The FAQ section is accessible from the dashboard through the FAQ button.
-3. The FAQ content is organized and readable.
+**Purpose**  
+The FAQ section helps students quickly find answers to common university-related questions without needing to contact support.
 
-## What I Implemented
-- Added a dashboard interface with navigation buttons
-- Implemented the Student Profile Card feature
-- Implemented the FAQ Section feature
-- Added navigation between the dashboard, profile page, and FAQ page
-- Applied styling to center content and improve the layout
+**Expected User**  
+Students using the MyUniversityBuddy application.
 
-## Problems / Challenges Encountered
-- Adjusting the layout so the content appears centered on the page
-- Organizing the dashboard navigation between different sections of the app
+**Main Functionality**  
+The section displays a list of frequently asked questions and their corresponding answers.
+
+**Acceptance Criteria**
+1. The FAQ section displays at least three questions and answers.
+2. The questions and answers are clearly readable and organized.
+3. The feature works locally without needing an internet connection.
+
+---
+
+## Additional Interface Components
+The application uses a simple dashboard layout that includes:
+
+- Welcome dashboard section  
+- Navigation buttons to open Student Profile and FAQ pages  
+- Centered layout with card-style components  
+
+These components help organize the application and improve usability but are not counted as the two main features required for the assignment.
+
+---
+
+## What Was Implemented
+The application was built using **React with TypeScript and Vite**. The project includes a simple dashboard interface where users are welcomed and can choose which section to view.
+
+The two main features implemented are the **Student Profile Card** and the **FAQ Section**. These features are accessible through dashboard navigation buttons and are displayed on their own pages within the application.
+
+The application runs locally and does not rely on an internet connection.
+
+---
+
+## Problems or Challenges Encountered
+During development, there were some challenges related to layout alignment and component organization. Some elements were initially not centered properly on the page.
+
+This was resolved by adjusting the CSS layout and organizing the dashboard structure so the content would appear centered and visually balanced.
+
+Another challenge was connecting the dashboard navigation buttons to the feature components. This was solved by using React state to switch between the dashboard, profile page, and FAQ page.
+
+---
 
 ## Screenshots
-- Screenshot showing the dashboard interface
-- Screenshot showing the Student Profile Card page
-- Screenshot showing the FAQ Section page
+Screenshots of the application showing the dashboard interface, Student Profile Card, and FAQ Section.
