@@ -10,31 +10,25 @@ function StudentProfileCard() {
   return (
     <div
       style={{
+        width: "100%",
+        maxWidth: "600px",
         backgroundColor: "#ffffff",
         borderRadius: "16px",
         padding: "24px",
         boxShadow: "0 8px 20px rgba(0, 0, 0, 0.15)",
         borderLeft: "8px solid #4f46e5",
+        color: "#111827",
+        textAlign: "left",
       }}
     >
-      <h2 style={{ marginTop: 0, color: "#111827" }}>Student Profile</h2>
+      <h2 style={{ marginTop: 0, marginBottom: "20px" }}>Student Profile</h2>
 
-      <div style={{ display: "grid", gap: "12px" }}>
-        <p style={{ margin: 0, color: "#374151" }}>
-          <strong>Name:</strong> {student.name}
-        </p>
-        <p style={{ margin: 0, color: "#374151" }}>
-          <strong>Course:</strong> {student.course}
-        </p>
-        <p style={{ margin: 0, color: "#374151" }}>
-          <strong>Year Level:</strong> {student.yearLevel}
-        </p>
-        <p style={{ margin: 0, color: "#374151" }}>
-          <strong>Section:</strong> {student.section}
-        </p>
-        <p style={{ margin: 0, color: "#374151" }}>
-          <strong>Student ID:</strong> {student.studentId}
-        </p>
+      <div style={{ display: "grid", gap: "14px" }}>
+        <p style={{ margin: 0 }}><strong>Name:</strong> {student.name}</p>
+        <p style={{ margin: 0 }}><strong>Course:</strong> {student.course}</p>
+        <p style={{ margin: 0 }}><strong>Year Level:</strong> {student.yearLevel}</p>
+        <p style={{ margin: 0 }}><strong>Section:</strong> {student.section}</p>
+        <p style={{ margin: 0 }}><strong>Student ID:</strong> {student.studentId}</p>
       </div>
     </div>
   )
